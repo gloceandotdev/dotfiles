@@ -7,7 +7,7 @@ fish_add_path /opt/homebrew/opt/openjdk@21/bin
 alias neofetch='fastfetch -c neofetch'
 alias pppwn='cd ~/PPPwn && sudo python3 pppwn.py --interface=en8 --fw=1100'
 alias e='emacsclient -c -n'
-alias burp='brew update && brew upgrade --greedy'
+alias burp='brew update && brew upgrade'
 
 if status is-interactive
     if test "$TERM_PROGRAM" != "vscode" -a "$TERMINAL_EMULATOR" != "JetBrains-JediTerm" -a -z "$INSIDE_EMACS"
